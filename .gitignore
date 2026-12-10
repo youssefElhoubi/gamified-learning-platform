@@ -26,3 +26,5 @@ Thumbs.db
 # Prisma / local data
 *.db
 *.db-journal
+
+*.tsbuildinfo
