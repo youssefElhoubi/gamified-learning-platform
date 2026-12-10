@@ -1,0 +1,21 @@
+{
+    "description": "Gamified learning platform: skill roadmaps, lessons, XP, gate tests and live general tests.",
+    "engines": {
+        "node": "24.x",
+        "npm": "11.x"
+    },
+    "name": "gamified-learning-platform",
+    "packageManager": "npm@11.19.0",
+    "private": true,
+    "scripts": {
+        "docker:down": "docker compose down",
+        "docker:logs": "docker compose logs -f",
+        "docker:ps": "docker compose ps",
+        "docker:up": "docker compose up -d"
+    },
+    "version": "0.1.0",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ]
+}
